@@ -5,7 +5,7 @@
         <!-- Image -->
         <div class="fade-in relative">
           <img
-            src="/images/food-truck.jpg"
+            src="/images/street-food.jpg"
             alt="Notre container restaurant"
             class="w-full h-[400px] md:h-[500px] object-cover rounded-sm"
             loading="lazy"
